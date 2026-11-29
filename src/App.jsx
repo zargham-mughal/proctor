@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import ChatBot from './ChatBot.jsx';
 
 const services = [
   {
@@ -175,6 +176,8 @@ export default function App() {
           <span>AI · Automation · Results</span>
         </div>
       </footer>
+
+      <ChatBot />
     </>
   );
 }
